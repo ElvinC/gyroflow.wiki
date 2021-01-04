@@ -1,8 +1,8 @@
-### Camera calibration
+## Camera calibration
 
 Accurate image stabilization requires the knowledge of distortions caused by the camera system, as well as the focal length and resolution of the footage. Gyroflow has a built-in calibration tool built on [OpenCV](https://opencv.org/) that is able to determine these parameters using a clip of a calibration target. The default target is a chessboard pattern with 9x6 corners. The target can be found [here](https://raw.githubusercontent.com/opencv/opencv/master/doc/pattern.png) or alternatively from `file->calibration target` in the Gyroflow calibrator utility.
 
-### Getting calibration footage.
+### Getting calibration footage
 1. Display the 9x6 calibration pattern on a flat computer monitor, preferably in full screen. You can also print it out if you're old-school.
 2. Select the desired camera settings to calibrate for. Most importantly the field of view/focal length and aspect ratio, if applicable. Framerate and resolution doesn't matter, only if the resolution changes the field of view. Too low shutter speed may also cause motion blur, but it's usually fine.
 3. Record your screen from a bunch of different angles and distances in one clip. 10-20 is more than enough. Hold the camera still in each angle to avoid motion blur and make sure the full chessboard is in view. The following angles are recommended for getting distortion information from the full frame:
@@ -13,7 +13,7 @@ Accurate image stabilization requires the knowledge of distortions caused by the
    * Corner of chessboard aligned with corner of video.
 
 
-### Creating camera preset.
+### Creating camera preset
 1. Start the Gyroflow tool, preferably the newest version
 2. Open the camera calibrator utility.
 3. Open calibration video file using `File > Open file` or `Ctrl + O`.
