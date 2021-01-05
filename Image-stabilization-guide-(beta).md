@@ -1,4 +1,4 @@
-Note that this guide is mainly intended for beta testers as opposed to "production" use. The stabilization code is still work in progress and the following process will most likely change drastically as the program improves. Native blackbox stabilization support is being worked on, but files modified using [BlackboxToGPMF](https://github.com/Cleric-K/BlackboxToGPMF/tree/gui) can be used when combined with the proper lens calibration preset.
+Note that this guide is mainly intended for alpha/beta testers as opposed to "production" use. The stabilization code is still work in progress and the following process will most likely change drastically as the program improves. Native blackbox stabilization support is being worked on, but files modified using [BlackboxToGPMF](https://github.com/Cleric-K/BlackboxToGPMF/tree/gui) can be used when combined with the proper lens calibration preset.
 
 ### Prerequisites
 * Python installation with required dependencies
