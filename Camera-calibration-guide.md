@@ -23,7 +23,7 @@ Accurate image stabilization requires the knowledge of distortions caused by the
 7. If result is totally wrong or the `RMS error` is very high after adding a frame, click `Remove last frame` or reopen file to reset calibration.
 8. After all required frames are added and processed, the straight lines should be straight in the undistorted video. RMS error should be under 5 (pixels).
 9. Click `Export preset file` and save the preset as a JSON file.
-10. Feel free to send the file to be included as a default preset.
+10. Feel free to send the file to be included as a default preset. Try to name the file something that uniquely identifies the camera + settings, e.g. `GoPro_Hero_8_4K_4by3_wide.json`. At the moment you _shouldn't_ go ahead and make a profile for every single setting, only the one or two you'll be testing out. The information contained in the preset may change, and it would suck to have to redo every single preset.
 
 Example of what calibration result should look like:
 ![calibrator_screenshot](https://raw.githubusercontent.com/ElvinC/gyroflow/master/media/calibrator_screenshot.png)
