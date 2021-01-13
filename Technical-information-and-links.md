@@ -12,3 +12,4 @@ Since I haven't really worked on image processing before this project, a lot of 
 * https://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Oth_Rolling_Shutter_Camera_2013_CVPR_paper.pdf
 * https://www.microsoft.com/en-us/research/wp-content/uploads/2010/03/main.pdf
 * https://users.isy.liu.se/en/cvl/perfo/papers/ovren_icra15.pdf
+* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.108.7767&rep=rep1&type=pdf
