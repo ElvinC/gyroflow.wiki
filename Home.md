@@ -1,1 +1,1 @@
-Welcome to the gyroflow wiki!
+# Warning: This wiki contains outdated information. Find the Gyroflow software here: https://github.com/gyroflow/gyroflow and the docs here: https://docs.gyroflow.xyz/
