@@ -1,3 +1,5 @@
+# Warning: This is outdated information. Find the Gyroflow software here: https://github.com/gyroflow/gyroflow and the docs here: https://docs.gyroflow.xyz/
+
 Since I haven't really worked on image processing before this project, a lot of time was spent reading and researching the theory behind image stabilization, orientation determination, and computer vision. The following is an unstructured list of ressources that were helpful during the research, even if not implemented in Gyroflow (yet).
 
 * https://graphics.stanford.edu/papers/stabilization/karpenko_gyro.pdf
