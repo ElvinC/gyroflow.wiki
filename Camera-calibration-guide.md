@@ -1,3 +1,5 @@
+# Warning: This is outdated information. Find the Gyroflow software here: https://github.com/gyroflow/gyroflow and the docs here: https://docs.gyroflow.xyz/
+
 ## Camera calibration
 
 Accurate image stabilization requires the knowledge of distortions caused by the camera system, as well as the focal length and resolution of the footage. Gyroflow has a built-in calibration tool built on [OpenCV](https://opencv.org/) that is able to determine these parameters using a clip of a calibration target. The default target is a chessboard pattern with 9x6 corners. The target can be found [here](https://raw.githubusercontent.com/opencv/opencv/master/doc/pattern.png) or alternatively from `file->calibration target` in the Gyroflow calibrator utility.
