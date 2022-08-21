@@ -1,3 +1,5 @@
+# Warning: This is outdated information. Find the Gyroflow software here: https://github.com/gyroflow/gyroflow and the docs here: https://docs.gyroflow.xyz/
+
 Note that this guide is mainly intended for alpha/beta testers as opposed to "production" use. The stabilization code is still work in progress and the following process will most likely change drastically as the program improves. Native blackbox stabilization support is being worked on, but files modified using [BlackboxToGPMF](https://github.com/Cleric-K/BlackboxToGPMF/tree/gui) can be used when combined with the proper lens calibration preset. The plan for the next public alpha will be to streamline the process and add a video guide for alpha testers. If you can't get this to work at the moment, I recommend following the progress through Discord/Facebook and waiting a couple of weeks for the next update instead of contacting me for help.
 
 ### Prerequisites
